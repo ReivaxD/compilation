@@ -1,0 +1,21 @@
+
+1)
+    mot accepté : aa
+    mot rejeté : aaa
+
+2)
+    a . b . (a.b)*
+
+3)
+    a . (a . a)*
+
+4)
+    a . ((aa)*  |  (aa)*)
+    -> oui il est accepté par 3)
+
+5)
+    deja indirectement fait
+
+6)
+    (a|b)* . a . b . b
+    

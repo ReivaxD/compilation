@@ -1,0 +1,102 @@
+
+Exercice 1
+
+# priorité croissante :  | · * ()
+a)  Faux
+    baaaa |!= (ab)*
+    baaaa |= ba*
+
+b)  Faux
+    priorité '.' > '|'
+    -> aa|b => (a.a)|b
+    ab |= a(a|b)
+    ab |!= aa|b
+
+c)  Vrai
+    priorité '*' > '|'
+    -> a|b* => a|(b*)
+
+Exercice 2
+
+a)
+    [aab, aaab]
+
+b) 
+    [a, aab, aaab, aabaab, abaabaaabaaaab]
+
+c) 
+    [e, aab, aaab, aabaab, abaabaaabaaaab]
+
+d) 
+    [e, aab, aaab, aabaab]
+
+e) 
+    [e, a, aab]
+
+Exercice 3
+
+L(a) = {a, b}
+
+L(b) = {aa, ab, ba, bb}
+
+L(c) = {w |= {a}*}
+
+L{d} = {w |= {a, b}* |  w |= (a | b)* }
+
+L(e) = {w |= {a, b}* |  w |= w.a | w.b | e}
+
+L(f) = {w |= {a, b}* |  w |= (a | b)* }
+
+L(g) = {w |= {a, b}* | a.{b}*  |  {b}* }
+
+L(h) = {a, w |= {a, b}* | {a}* . b}
+
+L(i) = {w |= {a, b}* | E(u) |= {a, b}* , w = aua}
+
+L(j) = {w |= {a, b}* | E(u) |= {a}* , w = ubububu}
+
+Exercice 4
+
+a) 
+r+ = r . r*
+
+b)
+r? = 0 | r 
+
+c)
+[abc] = a | b | c
+
+d)
+[a-z] = a | b | c | ... | x | y | z
+
+Exercice 5
+
+a)
+r = (0|1)* . 0 . 0
+
+b) 
+r = (0|1)* . ((1 . 0 . 0) | (0 . 0 . 0))
+
+c) SUSPEND
+r = (0 . 0 . 1 . 1) | 0 | 1 | 01 | 10 | 010 | 101 | e | X | Y
+X = (01)* . 010
+Y = (10)* . 101
+
+d) SUSPEND
+r = (100) | 
+
+Exercice 6
+
+HTML -> colHTML3 | colHTML6
+colHTML6 -> colHTML3 . colHTML3
+colHTML3 -> hexa . hexa . hexa
+hexa -> 0 | 1 | ... | E | F 
+
+Exercice 7
+
+ADA -> lettre . ( (lettre | chiffre | noDbackS)* . (lettre | chiffre) )*
+noDbackS -> (lettre . backS) | (chiffre . backS)
+lettre -> a | ... | z
+chiffre -> 0 | ... | 9
+backS -> '_'
+
